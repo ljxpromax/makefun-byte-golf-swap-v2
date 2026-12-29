@@ -26,4 +26,4 @@ if (text.endsWith("\n")) {
 const result = lines.map(swapAdjacent).join("\n") + "\n";
 
 mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, inputName.replace(/\.in$/, ".out")), result);
+writeFileSync(join(outputDir, inputName.slice(0, -3) + ".out"), result);
